@@ -176,13 +176,13 @@ header img {
     justify-content: space-between;
 }
 .decorate1 {
-    width: 70%;
+    width: 100%;
     height: 80%;
     background-color: gainsboro;
 }
 .decorate1::after {
     content: '';
-    width: 70%;
+    width: 90%;
     height: 80%;
     border: 1px solid black;
     position: absolute;
@@ -347,7 +347,13 @@ header img {
     margin: 0 auto;
 }
 
-.main3-1 img {
+.main3 img {
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    width: 50%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+.main3-1 video {
     box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
     width: 50%;
     border-radius: 20px;
