@@ -316,7 +316,7 @@ header img {
 .third {
     font-family: 'Pretendard';
     width: 100%;
-    height: 2000px;
+    height: 3000px;
     position: relative;
 }
 .third h1 {
@@ -331,7 +331,7 @@ header img {
     position: relative;
     display: flex;
     margin: 2rem auto;
-    padding-top: 100px;
+    padding-top: 10px;
     justify-content: space-between;
 }
 .main3 img {
@@ -344,6 +344,7 @@ header img {
     max-width: 1200px;
     position: relative;
     display: flex;
+    padding-top: 200px;
     margin: 0 auto;
 }
 
